@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 450px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid #475569;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #38bdf8;
+}
+
+/* Strength Meter styling */
+.meter-container {
+    background: #475569;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+#meter-bar {
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s, background-color 0.3s;
+}
+
+#strength-text {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Feedback Box */
+#feedback-section {
+    background: #334155;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+#feedback-section.hidden {
+    display: none;
+}
+
+h4 {
+    color: #f1f5f9;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+ul {
+    list-style-type: "⚠ ";
+    padding-left: 20px;
+    color: #fca5a5;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.suggestion-box {
+    border-top: 1px solid #475569;
+    padding-top: 10px;
+    font-size: 13px;
+}
+
+#alternative-text {
+    color: #4ade80;
+    font-family: monospace;
+    font-size: 15px;
+    margin-top: 4px;
+}
+/* Keeps everything contained inside the input group block */
+.input-group {
+    margin-bottom: 20px;
+    position: relative; /* Acts as an anchor point for items inside */
+    width: 100%;
+}
+
+/* Forces the input field container to stay exactly inside the card boundaries */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+    display: block; 
+}
+
+/* Adjusts the input padding so text doesn't overlap the eye symbol */
+.password-wrapper input {
+    width: 100%;
+    padding: 12px;
+    padding-right: 45px; /* Added extra space on the right side */
+    border-radius: 6px;
+    border: 2px solid #475569;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+/* Locks the eye icon exactly inside the right margin of the input box */
+#toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+    font-size: 16px;
+    z-index: 10; /* Forces the eye icon to sit on top of the text field layer */
+}
+

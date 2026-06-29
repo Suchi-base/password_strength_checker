@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiranex Cyber Security - Password Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h2>ShieldCheck</h2>
+        <p class="subtitle">Thiranex Cyber Security Tool</p>
+        
+        <div class="input-group">
+            <label for="password">Enter Password</label>
+            <input type="password" id="password" placeholder="Type a password..." maxlength="10">
+            <span id="toggle-password">👁️</span>
+        </div>
+
+        <!-- Strength Meter Bar -->
+        <div class="meter-container">
+            <div id="meter-bar"></div>
+        </div>
+        <p id="strength-text">Strength: Empty</p>
+
+        <!-- Real-time Feedback Lists -->
+        <div id="feedback-section" class="hidden">
+            <h4>Suggestions to improve:</h4>
+            <ul id="feedback-list"></ul>
+            
+            <div class="suggestion-box">
+                <strong>Suggested Alternative:</strong>
+                <p id="alternative-text">-</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
